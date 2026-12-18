@@ -6,3 +6,10 @@ __pycache__/
 .env
 eventos.db
 respaldo/
+
+# Local agent instructions and skills
+AGENTS.md
+CLAUDE.md
+CODEX.md
+GEMINI.md
+.claude/
